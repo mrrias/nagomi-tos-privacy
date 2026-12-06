@@ -24,5 +24,5 @@ does not use analytics or advertising cookies.
 
 ## Resources
 
-- [Nagomi Discord server](https://discord.gg/h2cvpaFdxm)
+- [Nagomi Discord server](https://discord.gg/VWuqRYqB3a)
 - [Nagomi bot repository](https://github.com/mrrias/nagomi-bot)
