@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css" />
+    <title>Nagomi – Discord Bot</title>
+    <meta
+      name="description"
+      content="Nagomi is a community Discord bot for support tickets, server guides, and useful commands."
+    />
+  </head>
+  <body>
+    <header class="site">
+      <div class="wrap">
+        <a class="brand" href="index.html" data-bind="botName">Nagomi</a>
+        <nav
+          class="site-nav"
+          id="site-nav"
+          data-site-nav
+          aria-label="Main navigation"
+        >
+          <a href="index.html">Home</a>
+          <a href="index.html#commands">Commands</a>
+          <a href="terms.html">Terms</a>
+          <a href="privacy.html">Privacy</a>
+          <a data-href="supportUrl" href="#">Support</a>
+        </nav>
+        <div class="header-actions">
+          <button
+            class="theme-toggle"
+            type="button"
+            data-theme-toggle
+            data-next-theme="dark"
+            aria-label="Switch to dark mode"
+            title="Switch to dark mode"
+          >
+            <svg
+              class="theme-icon theme-icon--moon"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path
+                d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"
+              />
+            </svg>
+            <svg
+              class="theme-icon theme-icon--sun"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"
+              />
+            </svg>
+          </button>
+          <button
+            class="menu-toggle"
+            type="button"
+            data-menu-toggle
+            aria-controls="site-nav"
+            aria-expanded="false"
+            aria-label="Open navigation menu"
+            title="Open navigation menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="hero">
+        <div>
+          <h1><span data-bind="botName">Nagomi</span> for the community</h1>
+          <p class="lead" data-bind="tagline">
+            A community bot for tickets, server guides, and useful commands.
+          </p>
+          <p>
+            Built for the
+            <strong data-bind="serverName">Nagomi Discord server</strong>, with
+            support tools for the community.
+          </p>
+          <div class="actions">
+            <a class="btn" data-href="supportUrl" href="#">Join Nagomi</a>
+          </div>
+        </div>
+        <div class="chat" id="chat" aria-label="Example conversation">
+          <p class="msg">
+            <b>Alex</b><br />
+            <span class="cmd">/help</span>
+          </p>
+          <p class="msg">
+            <b>Nagomi</b><br />Need more options? Try /commands.
+          </p>
+        </div>
+      </section>
+
+      <section id="commands">
+        <h2>What it does</h2>
+        <ul class="features">
+          <li>
+            <strong>Support tickets</strong>
+            <span
+              >Open a ticket to apply for staff, report a member, discuss a
+              partnership, or ask for help. Ticket messages are visible to the
+              requester and authorized staff. Closed tickets are sent to the
+              server's configured transcript channel.</span
+            >
+          </li>
+          <li>
+            <strong>Server guides</strong>
+            <span
+              ><code>/help</code>, <code>/commands</code>, and
+              <code>/channels</code> help members find server information and
+              bot commands.</span
+            >
+          </li>
+          <li>
+            <strong>Bug reports</strong>
+            <span
+              ><code>/bug-report</code> sends your report, Discord username,
+              and account ID directly to the developer.</span
+            >
+          </li>
+          <li>
+            <strong>Anonymous venting — coming soon</strong>
+            <span
+              >Anonymous venting through Modmail is planned, but is not
+              available yet. The privacy details will be updated before it
+              launches.</span
+            >
+          </li>
+        </ul>
+
+        <h2>Commands</h2>
+        <table class="cmds">
+          <tbody>
+            <tr>
+              <td><code>/help</code></td>
+              <td>Open the general Nagomi server guide.</td>
+            </tr>
+            <tr>
+              <td><code>/commands</code></td>
+              <td>View the available bot commands.</td>
+            </tr>
+            <tr>
+              <td><code>/channels</code></td>
+              <td>View the server channel guide.</td>
+            </tr>
+            <tr>
+              <td><code>/bug-report</code></td>
+              <td>Send a bug report to the developer.</td>
+            </tr>
+            <tr>
+              <td><code>/panel</code></td>
+              <td>Create the support ticket panel (administrators).</td>
+            </tr>
+            <tr>
+              <td><code>/guide</code></td>
+              <td>Post the channel guide (administrators).</td>
+            </tr>
+            <tr>
+              <td><code>/close</code></td>
+              <td>Close the current ticket (authorized staff).</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="note">
+          Anonymous venting through Modmail is planned; there is no
+          <code>/vent</code> command yet. See the
+          <a href="privacy.html">Privacy Policy</a> for details.
+        </p>
+      </section>
+    </main>
+
+    <section
+      class="cookie-notice"
+      data-cookie-notice
+      aria-labelledby="cookie-notice-title"
+      hidden
+    >
+      <h2 id="cookie-notice-title">Remember your theme?</h2>
+      <p>
+        Accept to remember your color mode using first-party cookies. No
+        analytics cookies are used. If you reject, no cookies are stored and
+        your system theme is used; this notice will return on reload or when
+        you open another page.
+        <a href="privacy.html#cookies">Cookie details</a>
+      </p>
+      <div class="cookie-actions">
+        <button
+          class="cookie-button cookie-button--reject"
+          type="button"
+          data-cookie-reject
+        >
+          Reject
+        </button>
+        <button
+          class="cookie-button cookie-button--accept"
+          type="button"
+          data-cookie-accept
+        >
+          Accept cookies
+        </button>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        <span>
+          &copy; <span data-year>2026</span>
+          <span data-bind="ownerName">@._yumeka</span>. Not affiliated with
+          Discord Inc.
+        </span>
+        <span>
+          <a href="terms.html">Terms of Service</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a data-href="repositoryUrl" href="#">GitHub</a>
+          <button
+            class="cookie-settings"
+            type="button"
+            data-cookie-settings
+          >
+            Cookie settings
+          </button>
+        </span>
+      </div>
+    </footer>
+  </body>
+</html>
