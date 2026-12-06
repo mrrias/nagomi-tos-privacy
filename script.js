@@ -3,7 +3,7 @@ const CONFIG = {
   botName: "Nagomi",
   tagline: "A community bot for tickets, server guides, and useful commands.",
   serverName: "Nagomi Discord server",
-  supportUrl: "https://discord.gg/h2cvpaFdxm",
+  supportUrl: "https://discord.gg/VWuqRYqB3a",
   developerUrl: "https://github.com/mrrias",
   repositoryUrl: "https://github.com/mrrias/nagomi-bot",
   ownerName: "@._yumeka",
