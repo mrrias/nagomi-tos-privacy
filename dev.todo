@@ -2,8 +2,9 @@ NEW = ctrl + enter
 DONE = alt + d
 CANCEL = alt + c
 
-☐ review tos
-☐ review privacy policy
-☐ alter styling
+✔ review tos @done(26-12-07 15:33)
+✔ review privacy policy @done(26-12-07 15:33)
+
+☐ change styling
 ☐ add docs
     ☐ move commands to docs page

@@ -1,4 +1,3 @@
-// ====== EDIT THESE ======
 const CONFIG = {
   botName: "Nagomi",
   tagline: "A community bot for tickets, server guides, and useful commands.",
@@ -7,9 +6,8 @@ const CONFIG = {
   developerUrl: "https://github.com/mrrias",
   repositoryUrl: "https://github.com/mrrias/nagomi-bot",
   ownerName: "@._yumeka",
-  effectiveDate: "6 December 2026",
+  updatedDate: "7 December 2026",
 };
-// ========================
 
 const cookieNames = {
   consent: "nagomi_cookie_consent",
