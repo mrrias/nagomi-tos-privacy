@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css" />
+    <title>Documentation – Nagomi</title>
+  </head>
+  <body>
+    <header class="site">
+      <div class="wrap">
+        <a class="brand" href="index.html" data-bind="botName">Nagomi</a>
+        <nav
+          class="site-nav"
+          id="site-nav"
+          data-site-nav
+          aria-label="Main navigation"
+        >
+          <a href="index.html">Home</a>
+          <a href="index.html#commands">Commands</a>
+          <a href="docs.html">Documentation</a>
+          <a href="terms.html">Terms</a>
+          <a href="privacy.html">Privacy</a>
+          <a
+            data-href="supportUrl"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Support</a>
+        </nav>
+        <div class="header-actions">
+          <button
+            class="theme-toggle"
+            type="button"
+            data-theme-toggle
+            data-next-theme="dark"
+            aria-label="Switch to dark mode"
+            title="Switch to dark mode"
+          >
+            <svg
+              class="theme-icon theme-icon--moon"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path
+                d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"
+              />
+            </svg>
+            <svg
+              class="theme-icon theme-icon--sun"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"
+              />
+            </svg>
+          </button>
+          <button
+            class="menu-toggle"
+            type="button"
+            data-menu-toggle
+            aria-controls="site-nav"
+            aria-expanded="false"
+            aria-label="Open navigation menu"
+            title="Open navigation menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="legal">
+      <h1>Command Documentation</h1>
+      <p>
+        Use this template to document a Discord bot command. Replace the
+        placeholders with details for each command.
+      </p>
+
+      <h2><code>/command-name</code></h2>
+      <p>A short description of what the command does.</p>
+
+      <h3>Usage</h3>
+      <p><code>/command-name &lt;required-option&gt; [optional-option]</code></p>
+
+      <h3>Command details</h3>
+      <ul>
+        <li><strong>Availability:</strong> Where the command can be used.</li>
+        <li><strong>Permissions:</strong> Who can use the command.</li>
+        <li><strong>Cooldown:</strong> How often the command can be used.</li>
+      </ul>
+
+      <h3>Options</h3>
+      <table class="cmds">
+        <thead>
+          <tr>
+            <th scope="col">Option</th>
+            <th scope="col">Required</th>
+            <th scope="col">Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>required-option</code></td>
+            <td>Yes</td>
+            <td>Describe the value the user must provide.</td>
+          </tr>
+          <tr>
+            <td><code>optional-option</code></td>
+            <td>No</td>
+            <td>Describe the optional value and its default, if any.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Examples</h3>
+      <ul>
+        <li><code>/command-name example</code> — Describe this usage.</li>
+        <li><code>/command-name example optional-value</code> — Describe this usage.</li>
+      </ul>
+
+      <h3>Responses and errors</h3>
+      <p>
+        Explain what the bot replies with, whether the response is ephemeral,
+        and what users should do if the command fails.
+      </p>
+    </main>
+
+    <section
+      class="cookie-notice"
+      data-cookie-notice
+      aria-labelledby="cookie-notice-title"
+      hidden
+    >
+      <h2 id="cookie-notice-title">Remember your theme?</h2>
+      <p>
+        Accept to remember your color mode using first-party cookies. No
+        analytics cookies are used. If you reject, no cookies are stored and
+        your system theme is used; this notice will return on reload or when
+        you open another page.
+        <a href="privacy.html#cookies">Cookie details</a>
+      </p>
+      <div class="cookie-actions">
+        <button
+          class="cookie-button cookie-button--reject"
+          type="button"
+          data-cookie-reject
+        >
+          Reject
+        </button>
+        <button
+          class="cookie-button cookie-button--accept"
+          type="button"
+          data-cookie-accept
+        >
+          Accept cookies
+        </button>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        <span>
+          &copy; <span data-year>2026</span>
+          <span data-bind="ownerName">@._yumeka</span>. Not affiliated with
+          Discord Inc.
+        </span>
+        <span>
+          <a href="terms.html">Terms of Service</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <button
+            class="cookie-settings"
+            type="button"
+            data-cookie-settings
+          >
+            Cookie settings
+          </button>
+        </span>
+      </div>
+    </footer>
+  </body>
+</html>

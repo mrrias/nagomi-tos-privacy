@@ -7,4 +7,8 @@ CANCEL = alt + c
 
 ☐ change styling
 ☐ add docs
+    ✔ add file (copy html structure from tos) @done(26-12-07 15:38)
+    ✔ add base template for cmd docs @done(26-12-07 15:41)
+    ☐ remove cmd info from home page
+        ☐ add docs page preview [?]
     ☐ move commands to docs page
