@@ -5,6 +5,11 @@ CANCEL = alt + c
 
 ☐ change styling [?]
 ☐ add docs
+
+    ☐ make each command a card [?]
+        ☐ overview title above cards for utility, fun, etc
+        ☐ swipe through cards (like playing cards) to view each command
+
     ✔ add file (copy html structure from tos) @done(26-12-07 15:38)
     ✔ add base template for cmd docs @done(26-12-07 15:41)
     ☐ remove cmd info from home page
