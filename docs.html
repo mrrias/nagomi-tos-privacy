@@ -24,7 +24,6 @@
           aria-label="Main navigation"
         >
           <a href="index.html">Home</a>
-          <a href="index.html#commands">Commands</a>
           <a href="docs.html">Documentation</a>
           <a href="terms.html">Terms</a>
           <a href="privacy.html">Privacy</a>
@@ -81,59 +80,116 @@
       </div>
     </header>
 
-    <main class="legal">
+    <main class="docs">
       <h1>Command Documentation</h1>
       <p>
-        Use this template to document a Discord bot command. Replace the
-        placeholders with details for each command.
+        Browse Nagomi's available Discord slash commands. Swipe or scroll
+        through each category on smaller screens.
       </p>
 
-      <h2><code>/command-name</code></h2>
-      <p>A short description of what the command does.</p>
+      <section class="command-category" id="community">
+        <div class="command-category-heading">
+          <h2>Community</h2>
+          <span>Server guides and support</span>
+        </div>
+        <div class="command-cards" data-command-cards>
+          <article class="command-card">
+            <span class="command-type">Community</span>
+            <h3><code>/help</code></h3>
+            <p>Displays the general Nagomi server guide and directs members to useful server resources.</p>
+            <dl>
+              <div><dt>Usage</dt><dd><code>/help</code></dd></div>
+              <div><dt>Availability</dt><dd>Server members</dd></div>
+              <div><dt>Options</dt><dd>None</dd></div>
+              <div><dt>Response</dt><dd>Returns the server guide in Discord.</dd></div>
+            </dl>
+          </article>
 
-      <h3>Usage</h3>
-      <p><code>/command-name &lt;required-option&gt; [optional-option]</code></p>
+          <article class="command-card">
+            <span class="command-type">Community</span>
+            <h3><code>/commands</code></h3>
+            <p>Lists the slash commands that are available and provides a quick reference for their uses.</p>
+            <dl>
+              <div><dt>Usage</dt><dd><code>/commands</code></dd></div>
+              <div><dt>Availability</dt><dd>Server members</dd></div>
+              <div><dt>Options</dt><dd>None</dd></div>
+              <div><dt>Response</dt><dd>Returns the available command list in Discord.</dd></div>
+            </dl>
+          </article>
 
-      <h3>Command details</h3>
-      <ul>
-        <li><strong>Availability:</strong> Where the command can be used.</li>
-        <li><strong>Permissions:</strong> Who can use the command.</li>
-        <li><strong>Cooldown:</strong> How often the command can be used.</li>
-      </ul>
+          <article class="command-card">
+            <span class="command-type">Community</span>
+            <h3><code>/channels</code></h3>
+            <p>Shows a guide to the server's channels and explains where members should go for each purpose.</p>
+            <dl>
+              <div><dt>Usage</dt><dd><code>/channels</code></dd></div>
+              <div><dt>Availability</dt><dd>Server members</dd></div>
+              <div><dt>Options</dt><dd>None</dd></div>
+              <div><dt>Response</dt><dd>Returns the channel guide in Discord.</dd></div>
+            </dl>
+          </article>
 
-      <h3>Options</h3>
-      <table class="cmds">
-        <thead>
-          <tr>
-            <th scope="col">Option</th>
-            <th scope="col">Required</th>
-            <th scope="col">Description</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><code>required-option</code></td>
-            <td>Yes</td>
-            <td>Describe the value the user must provide.</td>
-          </tr>
-          <tr>
-            <td><code>optional-option</code></td>
-            <td>No</td>
-            <td>Describe the optional value and its default, if any.</td>
-          </tr>
-        </tbody>
-      </table>
+          <article class="command-card">
+            <span class="command-type">Support</span>
+            <h3><code>/bug-report</code></h3>
+            <p>Submits a bug report to the developer with details from the report, the Discord username, and account ID.</p>
+            <dl>
+              <div><dt>Usage</dt><dd><code>/bug-report</code></dd></div>
+              <div><dt>Availability</dt><dd>Server members</dd></div>
+              <div><dt>Options</dt><dd>Report details are provided in the command prompt</dd></div>
+              <div><dt>Response</dt><dd>Confirms submission and sends the report to the developer.</dd></div>
+            </dl>
+          </article>
+        </div>
+      </section>
 
-      <h3>Examples</h3>
-      <ul>
-        <li><code>/command-name example</code> — Describe this usage.</li>
-        <li><code>/command-name example optional-value</code> — Describe this usage.</li>
-      </ul>
+      <section class="command-category" id="administration">
+        <div class="command-category-heading">
+          <h2>Administration</h2>
+          <span>Staff and server setup</span>
+        </div>
+        <div class="command-cards" data-command-cards>
+          <article class="command-card">
+            <span class="command-type">Administration</span>
+            <h3><code>/panel</code></h3>
+            <p>Creates the support ticket panel members use to open a staff application, member report, partnership inquiry, or help request.</p>
+            <dl>
+              <div><dt>Usage</dt><dd><code>/panel</code></dd></div>
+              <div><dt>Permissions</dt><dd>Administrators</dd></div>
+              <div><dt>Options</dt><dd>None</dd></div>
+              <div><dt>Response</dt><dd>Posts the configured ticket panel in the current channel.</dd></div>
+            </dl>
+          </article>
 
-      <h3>Responses and errors</h3>
-      <p>
-        Explain what the bot replies with, whether the response is ephemeral,
-        and what users should do if the command fails.
+          <article class="command-card">
+            <span class="command-type">Administration</span>
+            <h3><code>/guide</code></h3>
+            <p>Posts the configured channel guide in the channel where the command is run.</p>
+            <dl>
+              <div><dt>Usage</dt><dd><code>/guide</code></dd></div>
+              <div><dt>Permissions</dt><dd>Administrators</dd></div>
+              <div><dt>Options</dt><dd>None</dd></div>
+              <div><dt>Response</dt><dd>Publishes the channel guide in the current channel.</dd></div>
+            </dl>
+          </article>
+
+          <article class="command-card">
+            <span class="command-type">Staff tools</span>
+            <h3><code>/close</code></h3>
+            <p>Closes the active support ticket and sends its transcript to the configured transcript channel.</p>
+            <dl>
+              <div><dt>Usage</dt><dd><code>/close</code></dd></div>
+              <div><dt>Permissions</dt><dd>Authorized staff</dd></div>
+              <div><dt>Options</dt><dd>None</dd></div>
+              <div><dt>Response</dt><dd>Closes the ticket and posts the transcript for configured staff review.</dd></div>
+            </dl>
+          </article>
+        </div>
+      </section>
+
+      <p class="note">
+        Anonymous venting through Modmail is planned, but there is no
+        <code>/vent</code> command yet.
       </p>
     </main>
 
