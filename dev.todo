@@ -4,14 +4,3 @@ CANCEL = alt + c
 
 
 ☐ change styling [?]
-✔ add docs @done(26-12-08 14:08)
-
-    ✔ make each command a card [?] @done(26-12-08 14:08)
-        ✔ overview title above cards for utility, fun, etc @done(26-12-08 14:08)
-        ✔ swipe through cards (like playing cards) to view each command @done(26-12-08 14:08)
-
-    ✔ add file (copy html structure from tos) @done(26-12-07 15:38)
-    ✔ add base template for cmd docs @done(26-12-07 15:41)
-    ✔ remove cmd info from home page @done(26-12-08 14:08)
-        ✔ add docs page preview [?] @done(26-12-08 14:08)
-    ✔ move commands to docs page @done(26-12-08 14:08)
